@@ -11,7 +11,7 @@
 
 *Final portfolio project of the **Data Analyst with Excel Bootcamp (Batch 26) at DQLab***
 
-[![Dashboard preview](images/dashboard-1-business-performance.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
+[![Dashboard preview](image/dashboard-1-business-performance.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
 
 **👆 Click the dashboard to open the interactive Excel workbook**
 
@@ -62,9 +62,9 @@ Power Query (Load & Clean)  ──▶  Power Pivot (Data Model)  ──▶  DAX 
 
 <table>
 <tr>
-<td align="center"><img src="images/power-query-connections.png" height="260"><br><sub>Power Query</sub></td>
-<td align="center"><img src="images/data-model-power-pivot.png" height="260"><br><sub>Data Model</sub></td>
-<td align="center"><img src="images/dax-measures.png" height="260"><br><sub>DAX Measures</sub></td>
+<td align="center"><img src="image/power-query-connections.png" height="260"><br><sub>Power Query</sub></td>
+<td align="center"><img src="image/data-model-power-pivot.png" height="260"><br><sub>Data Model</sub></td>
+<td align="center"><img src="image/dax-measures.png" height="260"><br><sub>DAX Measures</sub></td>
 </tr>
 </table>
 
@@ -75,13 +75,13 @@ Power Query (Load & Clean)  ──▶  Power Pivot (Data Model)  ──▶  DAX 
 A 3-page dashboard with navigation buttons and slicers (Year, City, Category). **Click any page to download or open the workbook.**
 
 ### Business Performance
-[![Business Performance](images/dashboard-1-business-performance.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
+[![Business Performance](image/dashboard-1-business-performance.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
 
 ### Sales & Customers
-[![Sales & Customers](images/dashboard-2-sales-customers.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
+[![Sales & Customers](image/dashboard-2-sales-customers.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
 
 ### Stores & Operations
-[![Stores & Operations](images/dashboard-3-stores-operations.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
+[![Stores & Operations](image/dashboard-3-stores-operations.png)](https://docs.google.com/spreadsheets/d/1zT7_uyyoj8pmo6QK4KiPQBSCvmMa7pYQ/edit?usp=sharing&ouid=113636685539586658931&rtpof=true&sd=true)
 
 ---
 
